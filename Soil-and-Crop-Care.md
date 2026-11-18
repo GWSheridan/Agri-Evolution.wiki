@@ -1,0 +1,33 @@
+# Soil and crop care
+
+Keep farmland watered and give plants enough light. The Soil Sampler overlay shows the crop's condition, genes, nutrition, weeds, support and active bonuses. Sneak-use the sampler on a crop or farmland to survey a 5×5 area.
+
+## Rake, plant and compost
+
+- **Wooden or Iron Rake.** Right-click a weedy crop or the farmland below it to clear weeds. Using the rake on farmland restores moisture and helps Agri crop nutrition. Sneak-use the Iron Rake for a 3×3 weed sweep. It spends durability on plots it clears.
+- **Gardening Trowel.** Hold seeds in your offhand and use the trowel on the soil to plant. Sneak-use on farmland to plant a 3×3 patch, starting in the centre and skipping occupied plots. Use it on a growing Agri crop once per planting for one growth stage and 10 nutrition.
+- **Compost Bin.** Add crops, leaves or pulled weeds until all eight units are filled. Pulled weeds add two units. After ten ticking seconds, use an empty hand to collect two Nutrient Compost. Save some for research and breeding.
+
+## Crop supports
+
+Use a support on an Agri crop to fit a trellis. Wood wears first, iron lasts longer and reduces weed trouble, and obsidian lasts indefinitely and prevents weeds from starting on supported crops. Right-click with a stronger support to upgrade and get the old support back. Harvesting and replanting can be managed with the greenhouse controls. [Breeding bonuses](Breeding-and-Genetics)
+
+Basil at stage 4 or higher halves the chance of new weeds on neighbouring Tomato plants. Harvesting ripe Beans restores eight nutrition to adjacent Corn. Plant companions side by side.
+
+## Research better farmland
+
+Right-click a soil block with the Soil Sampler to collect a specimen. Each location counts once for that sampler. Dirt, Grass Block, Coarse Dirt, Rooted Dirt, Podzol, vanilla Farmland and the five custom farmland blocks all count. Bring your sampler and specimens to a **Soil Research Table** and click **Analyze**. Reuse the same sampler, which holds your research progress.
+
+To make a tier, insert the previous soil and required ingredient, then click **Refine Farmland**.
+
+| Samples studied | Farmland | Inputs | Table | Growth multiplier |
+| --- | --- | --- | --- | --- |
+| 8 | Cultivated | Dirt + Nutrient Compost | Mk I | ×2 |
+| 24 | Nutrient | Cultivated + Copper Ingot | Mk I | ×4 |
+| 48 | Mythic | Nutrient + Amethyst Shard | Mk I | ×8 |
+| 72 | Arcane | Mythic + Gold Ingot | Mk II | ×16 |
+| 96 | Celestial | Arcane + Echo Shard | Mk III | ×32 |
+
+At 48 studied specimens, use a **Refinement Upgrade** on the table for Mk II. At 72, use a **Mastery Upgrade** on the Mk II table. Mk II can study or refine two at a time, while Mk III can handle four. [Upgrade recipes](Crafting-and-Cooking-Recipes)
+
+For a resource catalyst, place its listed block one level below the farmland, two levels below the plant. For example, an Iron Block underneath the soil boosts Iron crops. [Catalyst lookup](Crop-Catalogue)
