@@ -10,7 +10,7 @@ Keep farmland watered and give plants enough light. The Soil Sampler overlay sho
 
 ## Crop supports
 
-Use a support on an Agri crop to fit a trellis. Wood wears first, iron lasts longer and reduces weed trouble, and obsidian lasts indefinitely and prevents weeds from starting on supported crops. Right-click with a stronger support to upgrade and get the old support back. Harvesting and replanting can be managed with the greenhouse controls. [Breeding bonuses](Breeding-and-Genetics)
+Use a support on an Agri crop to fit a trellis. Wood lasts 20 minutes of loaded play. Iron lasts four hours of loaded play and reduces weed trouble. Obsidian lasts indefinitely and keeps the crop free of weeds. Right-click with a stronger support to upgrade and get the old support back. Sneak-use a Gardening Spanner on the plant to take the support back. Worn supports keep their remaining life, and unused supports stack with fresh ones. Greenhouse auto-replanting carries over an installed support and its wear. [Breeding bonuses](Breeding-and-Genetics)
 
 Basil at stage 4 or higher halves the chance of new weeds on neighbouring Tomato plants. Harvesting ripe Beans restores eight nutrition to adjacent Corn. Plant companions side by side.
 
