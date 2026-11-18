@@ -1,6 +1,6 @@
 # Crafting and cooking recipes
 
-The 82 crafting recipes supplied by Agri Evolution. Each shaped row is written left to right, with rows separated by a slash. A dot stands for an empty slot. Ingredients with a `#` are item tags and accept any matching item. For jar recipes and farmland refinement, see [Food and garden orders](Food-and-Garden-Orders) and [Soil and crop care](Soil-and-Crop-Care).
+The 84 crafting recipes supplied by Agri Evolution. Each shaped row is written left to right, with rows separated by a slash. A dot stands for an empty slot. Ingredients with a `#` are item tags and accept any matching item. For jar recipes and farmland refinement, see [Food and garden orders](Food-and-Garden-Orders) and [Soil and crop care](Soil-and-Crop-Care).
 
 ## Starter seeds
 
@@ -17,6 +17,7 @@ The 82 crafting recipes supplied by Agri Evolution. Each shaped row is written l
 | --- | --- | --- |
 | Advanced Hybridization Core | `A` Amethyst Shard, `E` Ender Pearl, `B` Blaze Powder, `C` Advanced Laboratory Research Upgrade, `D` Diamond | `AEA` / `BCB` / `ADA` |
 | Advanced Laboratory Research Upgrade | `D` Diamond, `S` Genetic Sample, `G` Gold Ingot, `L` Botanical Genetics Laboratory | `DSD` / `GLG` / `DSD` |
+| Batch Cooking Station | `C` Copper Ingot, `F` Furnace, `P` Preserving Station, `B` Bricks | `CCC` / `FPF` / `BBB` |
 | Botanical Genetics Laboratory | `D` Diamond, `R` Redstone, `S` Crop Support, `A` Seed Analyzer, `C` Nutrient Compost, `I` Seed Breeding Station | `DRD` / `SAS` / `CIC` |
 | Botanical Greenhouse Controller | `G` Glass, `I` Iron Ingot, `C` Irrigation Basin, `P` Composter | `GIG` / `GCG` / `GPG` |
 | Building & Machines Journal | Book, Copper Ingot, Paper | Any order |
@@ -32,6 +33,7 @@ The 82 crafting recipes supplied by Agri Evolution. Each shaped row is written l
 | Greenhouse Smart Farming Upgrade | `D` Diamond, `I` Iron Ingot, `R` Redstone, `A` Greenhouse Automation Upgrade, `C` Nutrient Compost, `S` Seed Analyzer | `DID` / `RAR` / `CSC` |
 | Iron Crop Support | Crop Support, 2 × Iron Ingot | Any order |
 | Iron Rake | `C` Copper Ingot, `S` Stick, `I` Iron Ingot | `III` / `.C.` / `.S.` |
+| Irrigation Controller | `C` Copper Ingot, `R` Repeater, `K` Comparator, `I` Irrigation Valve | `CRC` / `KIK` / `CCC` |
 | Irrigation Basin | `P` `#minecraft:planks` | `P.P` / `P.P` / `PPP` |
 | Irrigation Sprinkler | `C` Copper Ingot, `I` Iron Ingot, `B` Bucket | `CIC` / `.B.` / `.C.` |
 | Irrigation Valve | `C` Copper Ingot, `I` Iron Ingot, `L` Lever | `.C.` / `ILI` / `.C.` |

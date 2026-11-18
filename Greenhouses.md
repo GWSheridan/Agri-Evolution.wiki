@@ -25,7 +25,16 @@ The Vertical Greenhouse is a single machine that occupies **1×1×3** blocks. Pl
 2. Turn on **Grow** to harvest supported crops. A harvest costs **250 mB** and leaves the tray seed in place.
 3. Turn on **Breed** to cross eligible seeds. An offspring costs **500 mB**. Use **Auto pair** to rotate amongst trays, or **Fixed pair** to assign distinct **A** and **B** trays. Matching native seeds must have the same item and variant. Agri Evolution seeds use the regular breeding pool.
 4. Collect crops and seeds from their separate output rows. Set a batch target to stop breeding after a chosen number of offspring, or use **Unlimited**.
-5. Configure **Outputs** per face as **Crops**, **Seeds**, **Both** or **Off**. Route to side chests or place a hopper below. For a Seed Vault beside the base, choose **Seeds** or **Both** on that face. Use the vault filters to keep the species and gene minimums you want.
+5. Configure **Outputs** per face as **Crops**, **Seeds**, **Both** or **Off**. Route to side chests or place a hopper below. Right-click a face's output button to route **Rejected seeds** to it. For a Seed Vault beside the base, choose **Seeds** or **Both** on that face. Use the vault filters to keep the species and gene minimums you want.
+
+### Breed to a target
+
+1. Pick up an Agri seed on your cursor and click **Any species** to set a target species. Click the species control with an empty cursor to clear it.
+2. Set minimum **Growth**, **Yield** and **Resilience** values with **G**, **Y** and **R**. Left-click raises the minimum in steps of ten. Right-click lowers it.
+3. Choose a batch size. For example, set **5**, use a Tomato seed as the species sample, and set **Y ≥ 80** to stop after producing five qualifying Tomato seeds.
+4. Check the **Rejected seeds** row for offspring that missed the target. Each stored offspring uses 500 mB. Only qualifying seeds advance the batch. If the relevant output row is full, the next result waits for space.
+
+Changing the species, minimum genes or batch size starts a fresh count.
 
 | Pipe intake | Behaviour |
 | --- | --- |

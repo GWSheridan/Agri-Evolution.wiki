@@ -40,6 +40,16 @@ C = fresh Block of Copper     W = water source
 - Connect pipes or compatible water pumps to the **centre block of any of the six outer faces**. Comparators read the whole tank's fill level, from 0 when empty to 15 when full.
 - Drain the tank before moving it. Breaking a shell block dismantles the tank and restores the remaining copper. A nonempty tank can return one water source. A Mk II tank returns its Conduit.
 
+## Schedule irrigation zones
+
+1. Craft and place an **Irrigation Controller** within 32 blocks of your valves. Plumb each zone so its water route goes through the valve you want to control.
+2. Name each valve with a renamed Spanner. Sneak-use the Spanner on the controller, then sneak-use it on the named valve. Repeat for up to six valves.
+3. Open the controller. Set the start hour and choose a 10-, 20-, 40- or 80-second duration for each zone. The first listed zone takes priority if their schedules overlap.
+4. Set a water reserve. The controller checks the reachable supply once a second and holds a scheduled zone shut unless at least one source can deliver a bucket and there is a bucket's worth above the reserve.
+5. Click **Run** to water one zone immediately for its chosen duration, even outside its schedule or below the reserve. The zone still needs a full bucket at a connected source. A hand-closed or redstone-powered valve stays shut. Click **Stop** to end the run early.
+
+Linked valves are held closed outside their schedules. Keep the controller and fittings in loaded chunks during a scheduled run. Click **Unlink** on a row or break the controller to return the valve to its normal controls. [Controller recipe](Crafting-and-Cooking-Recipes)
+
 ## Route and control water
 
 Run your line **tank outlet → pipe → valve → sprinkler**. Pipes connect at right angles, branch and run vertically. Sneak-use the fitting when you want to place against it. A valve can connect on all six sides. Use an empty hand to toggle it, or power it with redstone to shut it. A shut valve touching a sprinkler stops the spray, including from stored water. A valve farther up the line blocks that supply route, and water already in the sprinkler can still run.

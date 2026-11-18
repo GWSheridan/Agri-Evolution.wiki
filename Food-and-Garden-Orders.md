@@ -4,6 +4,12 @@
 
 Use a crafting table for sandwiches, soups, stews, mains and desserts. Ingredients for meals go in any order. Grow a few rows of staple vegetables and herbs, then combine them with ingredients such as bread, rice, vanilla meat or fish. Choose a dish in the recipe reference to see the full ingredients. [Crafting and cooking recipes](Crafting-and-Cooking-Recipes)
 
+## Batch Cooking Station
+
+Choose one of the 44 existing meals with the recipe arrows and queue batches of **1**, **4** or **16**. Load the ingredients into the station and collect finished meals from their own row. Ingredient alternatives from the crafting table work here too. Empty containers left by crafting, such as a bottle from Berry Jam, go into **Containers**. Bowls that are part of the completed meal come back when you eat it.
+
+The queue holds eight jobs. Click the cross beside a job to cancel it. The station waits when it needs ingredients or room in an output slot, and keeps its inventory and queue when the world is saved. [Cooking station recipe](Crafting-and-Cooking-Recipes)
+
 ## Preserving Station
 
 Place the station and open it with your ingredients and empty glass bottles in your main inventory. Click **Preserve** beside the batch you want.
@@ -26,4 +32,6 @@ Sneak-right-click the box to toggle feeding. In the menu, use the buttons below 
 
 Place and open the board. Bring the goods listed for the order in your main inventory and click **Deliver**. Completing two orders unlocks the next tier. Regular orders pay emeralds, and the **Commissions** tab has one-time rewards.
 
-The **Seeds** tab lists commissions for crop lines with particular genetics or traits. Hover the requirement to see what qualifies. If a server adds datapack orders, the **Custom** tab lists repeatable deliveries. [Custom order format](Datapacks-and-Compatibility)
+The **Seeds** tab lists commissions for crop lines with particular genetics or traits. Hover the requirement to see what qualifies. If a server adds datapack orders, the **Custom** tab lists repeatable deliveries.
+
+Use the **Shared** tab to work on larger orders with other players. Each visit takes as much as you can offer up to the remaining amounts. Progress is shared across all boards in the world. When a round is complete, all contributors can return to claim their emeralds, including players who were offline when it finished. Complete another round to earn another reward. [Custom order format](Datapacks-and-Compatibility)

@@ -14,6 +14,12 @@ Use a support on an Agri crop to fit a trellis. Wood lasts 20 minutes of loaded 
 
 Basil at stage 4 or higher halves the chance of new weeds on neighbouring Tomato plants. Harvesting ripe Beans restores eight nutrition to adjacent Corn. Plant companions side by side.
 
+## Discover companion planting trials
+
+Use Grandmas Journal on either crop when a useful pair is growing side by side and the helper is ready. Open **Contents / Search → Companion trials** to see each recorded bonus alongside illustrations of the two crops. Unrecorded trials give a clue.
+
+Amber Marigold helps Cabbage, and Thyme helps Broccoli. Both reduce new weeds from stage 4. Harvest ripe Crimson Clover beside Strawberry or ripe Peas beside Cucumber to restore six nutrition to each adjacent plant. The existing Basil and Tomato and Beans and Corn pairings also count as discoveries.
+
 ## Research better farmland
 
 Right-click a soil block with the Soil Sampler to collect a specimen. Each location counts once for that sampler. Dirt, Grass Block, Coarse Dirt, Rooted Dirt, Podzol, vanilla Farmland and the five custom farmland blocks all count. Bring your sampler and specimens to a **Soil Research Table** and click **Analyze**. Reuse the same sampler, which holds your research progress.
