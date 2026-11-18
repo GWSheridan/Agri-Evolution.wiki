@@ -16,11 +16,11 @@ A Mk III basin refills beside a source water block. Moving a basin preserves the
 
 ## Irrigation Sprinkler
 
-Place the head above the field. It sprays a **9×9** area centred on the head and can reach farmland up to **eight blocks below**. Solid blocks and fluid in the spray path can stop coverage. An active head gives eligible crops **five times** the natural growth chances. Overlapping sprays share the same bonus.
+Place the head above the field. It sprays a **9×9** area centred on the head and can reach farmland up to **eight blocks below**. Solid blocks and fluid in the spray path can stop coverage. An active head gives eligible crops **five times** the natural growth chances. Overlapping sprays share the same bonus. With random ticks turned off, the sprinkler still waters the soil.
 
-Fill it directly with up to **four buckets**, or run pipes from a basin or reservoir. The sprinkler uses **25 mB every two seconds** while spraying, roughly 80 seconds per bucket. It can use its own stored water. Connected sources deliver a full bucket when a refill is needed.
+Fill it directly with up to **four buckets**, or run pipes from a basin or reservoir. With your main hand empty, a bucket in your offhand also works. The sprinkler uses **25 mB every two seconds** while spraying, roughly 80 seconds per bucket. It can use its own stored water. Connected sources deliver a full bucket when a refill is needed.
 
-Use the Spanner on the head to toggle **Continuous** or **Dry Soil Only**. Sneak-use it to cycle its redstone mode through **Pause when powered** (default), **Require power**, and **Ignore redstone**. Aim at the head while holding a Spanner to preview coverage. Green marks reachable soil, red marks obstructions and amber marks columns without soil.
+Use the Spanner on the head to toggle **Continuous** or **Dry Soil Only**. Sneak-use it to cycle its redstone mode through **Pause when powered** (default), **Require power**, and **Ignore redstone**. Aim at the head while holding a Spanner to preview coverage. Green marks reachable soil, red marks obstructions and amber marks columns without soil. When the redstone signal allows the head or its adjacent valve to open again, a paused spray resumes within its existing paid interval. Right-click with both hands empty to see which valve is blocking a spray, including its zone name and coordinates.
 
 ## Copper Water Reservoir
 
