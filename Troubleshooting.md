@@ -2,6 +2,8 @@
 
 | What you see | What to check |
 | --- | --- |
+| Panel extends beyond the screen | Hold Ctrl and scroll or press the arrow keys to move around the journal or machine panel. Ctrl+Shift+scroll moves sideways. Lowering Minecraft's GUI Scale also gives more room. |
+| Refill held in reserve | The controller is protecting stored supply water. A sprinkler can still use its own tank during its watering time. Add water, lower the reserve or use Run for a temporary override. |
 | No Wild Wheat Seeds | Break short or tall Overworld grass. The drop is random, so try several patches. |
 | Seedling grows slowly | Check light, soil hydration, weeds and nutrition with the Soil Sampler. For a resource crop, check the catalyst block under the farmland. |
 | Journal won't cross two plants | Both must be mature Agri crops within eight blocks. Sneak-use on the first, then right-click the second. Replant after a previous cross. |

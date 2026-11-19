@@ -20,6 +20,8 @@ Use an Agri seed on a **Seed Analyzer** to view its profile, compare seeds, and 
 
 The **Seed Bag** has nine seed slots and can deposit and sort loose seeds without merging different genetics. The **Seed Vault** has 27 slots. Search by species, variety name, `rare` or a gene threshold such as `growth>=75`. Middle-click two stacks to compare them. Shift-right-click a slot to lock or unlock it.
 
+Both stores accept the planting items supported by breeding machines, including Carrots, Potatoes, Nether Wart, Cocoa Beans, berries and opted-in modded seeds. A vault's species or gene intake filter still requires an Agri Evolution seed. Unnamed seeds retain their genes, rare traits and known ancestry through planting and harvests, too. Breeding two seeds of the same species in the station keeps an existing hybrid's ancestry.
+
 ## Breed with the Seed Breeding Station
 
 Place the station and put one seed in each parent slot. Agri seed pairs use the field recipe pool. Optional Nutrient Compost speeds these crosses up. Two supports of the same tier add the same mutation bonus as in the field. The station uses them only when it rolls a mutation recipe. A greenhouse can help with processing speed. Take the offspring from the output.

@@ -45,8 +45,10 @@ C = fresh Block of Copper     W = water source
 1. Craft and place an **Irrigation Controller** within 32 blocks of your valves. Plumb each zone so its water route goes through the valve you want to control.
 2. Name each valve with a renamed Spanner. Sneak-use the Spanner on the controller, then sneak-use it on the named valve. Repeat for up to six valves.
 3. Open the controller. Set the start hour and choose a 10-, 20-, 40- or 80-second duration for each zone. The first listed zone takes priority if their schedules overlap.
-4. Set a water reserve. The controller checks the reachable supply once a second and holds a scheduled zone shut unless at least one source can deliver a bucket and there is a bucket's worth above the reserve.
-5. Click **Run** to water one zone immediately for its chosen duration, even outside its schedule or below the reserve. The zone still needs a full bucket at a connected source. A hand-closed or redstone-powered valve stays shut. Click **Stop** to end the run early.
+4. Set a water reserve. Each automatic refill requires a full bucket at one reachable source, with at least 1,000 mB above the reserve across the supply. Water already stored in a sprinkler keeps watering during its scheduled time. A paid spray can finish its interval without another charge.
+5. Click **Run** to water one zone immediately for its chosen duration, even outside its schedule or below the reserve. It can use stored sprinkler water or draw a full bucket from a connected source. A hand-closed or redstone-powered valve stays shut. Click **Stop** to end the manual run; an eligible scheduled run can still open the zone.
+
+The Spanner and intake messages distinguish a closed valve from water held in reserve. Two heads trying to refill together cannot spend the same reserve. Reloading a controller closes stale valve states until its current schedule is checked.
 
 Linked valves are held closed outside their schedules. Keep the controller and fittings in loaded chunks during a scheduled run. Click **Unlink** on a row or break the controller to return the valve to its normal controls. [Controller recipe](Crafting-and-Cooking-Recipes)
 
