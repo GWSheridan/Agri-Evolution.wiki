@@ -2,6 +2,12 @@
 
 Put custom files in an enabled world datapack and run `/reload` on the server. Use full item IDs, including the namespace. Other mods supplying items must be installed on the server.
 
+Machine settings such as irrigation schedules, water reserves and greenhouse tray choices are set in game and saved with the world. Use datapacks for server-wide seed compatibility, tray harvests and custom orders. JEI is optional on all three loaders and lists Agri Evolution recipes when installed.
+
+## Crop rotation tags
+
+Add compatible crop blocks to the block tags under `agri_evolution:rotation/`. The families are `grain`, `legume`, `root`, `leafy`, `fruit`, `herb`, `flower` and `resource`. A tagged crop using Minecraft's standard crop behaviour can receive the natural-growth bonus. [Crop rotation](Soil-and-Crop-Care)
+
 ## External seeds
 
 The Seed Breeding Station can use supported vanilla crops and compatible modded planting items. Each native pair must match both the item and its variant data. Add eligible items to the `agri_evolution:external_breeding_seeds` item tag with a datapack. For example, save this as `data/agri_evolution/tags/item/external_breeding_seeds.json` and replace the example item ID with a real one.

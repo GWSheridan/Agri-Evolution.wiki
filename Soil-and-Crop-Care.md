@@ -8,6 +8,14 @@ Keep farmland watered and give plants enough light. The Soil Sampler overlay sho
 - **Gardening Trowel.** Hold seeds in your offhand and use the trowel on the soil to plant. Sneak-use on farmland to plant a 3×3 patch, starting in the centre and skipping occupied plots. Use it on a growing Agri crop once per planting for one growth stage and 10 nutrition.
 - **Compost Bin.** Add crops, leaves or pulled weeds until all eight units are filled. Pulled weeds add two units. After ten ticking seconds, use an empty hand to collect two Nutrient Compost. Save some for research and breeding.
 
+## Rotate crops and mulch the soil
+
+Harvest a mature crop, then plant a different crop family on the same plot. Rotated Agri crops get +10 on their growth roll out of 200. Supported vanilla crops such as wheat and carrots have a 20% chance of gaining an extra stage after natural growth. Resource crops share one family, so alternate them with a food crop or herb.
+
+Craft two **Compost Mulch** from one Nutrient Compost and two Pulled Weeds. Use it on the soil or the crop. For one Minecraft day it halves new weeds, Agri crop nutrition loss and the chance of upgraded farmland drying out. Mulched beds still need irrigation.
+
+The Soil Sampler's **CARE** tab shows rotation and mulch for its saved sample. Take another sample to refresh the reading.
+
 ## Crop supports
 
 Use a support on an Agri crop to fit a trellis. Wood lasts 20 minutes of loaded play. Iron lasts four hours of loaded play and reduces weed trouble. Obsidian lasts indefinitely and keeps the crop free of weeds. Right-click with a stronger support to upgrade and get the old support back. Sneak-use a Gardening Spanner on the plant to take the support back. Worn supports keep their remaining life, and unused supports stack with fresh ones. Greenhouse auto-replanting carries over an installed support and its wear. [Breeding bonuses](Breeding-and-Genetics)
@@ -19,6 +27,8 @@ Basil at stage 4 or higher halves the chance of new weeds on neighbouring Tomato
 Use Grandmas Journal on either crop when a useful pair is growing side by side and the helper is ready. Open **Contents / Search → Companion trials** to see each recorded bonus alongside illustrations of the two crops. Unrecorded trials give a clue.
 
 Amber Marigold helps Cabbage, and Thyme helps Broccoli. Both reduce new weeds from stage 4. Harvest ripe Crimson Clover beside Strawberry or ripe Peas beside Cucumber to restore six nutrition to each adjacent plant. The existing Basil and Tomato and Beans and Corn pairings also count as discoveries.
+
+Garlic helps Pepper, Rosemary helps Aubergine, Mint helps Coal and Coriander helps Redstone. These helpers halve the chance of new weeds from stage 4. Harvest ripe Lentil beside Iron or ripe Chickpea beside Copper to give the adjacent resource crop eight nutrition.
 
 ## Research better farmland
 
@@ -36,4 +46,4 @@ To make a tier, insert the previous soil and required ingredient, then click **R
 
 At 48 studied specimens, use a **Refinement Upgrade** on the table for Mk II. At 72, use a **Mastery Upgrade** on the Mk II table. Mk II can study or refine two at a time, while Mk III can handle four. [Upgrade recipes](Crafting-and-Cooking-Recipes)
 
-For a resource catalyst, place its listed block one level below the farmland, two levels below the plant. For example, an Iron Block underneath the soil boosts Iron crops. [Catalyst lookup](Crop-Catalogue)
+Open **Crop guide** at the Soil Research Table or open the resource catalyst guide from the Soil Sampler's CARE tab. Search for a crop to check which block it needs. Place that block directly under the farmland. An Iron Block under the soil, for example, boosts Iron crops. [Catalyst lookup](Crop-Catalogue)

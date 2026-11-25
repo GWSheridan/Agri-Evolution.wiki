@@ -2,9 +2,19 @@
 
 ## Install the mod
 
-1. Run **Minecraft Java Edition 1.21.1** with **NeoForge** and **Java 21**. The 1.2.36 source builds against NeoForge 21.1.265.
-2. Put the Agri Evolution JAR in your instance's `mods` folder. If you're joining a dedicated server, put the same version in the server's `mods` folder too.
-3. Join a world. Look for **Grandmas Journal** and the **Building & Machines Journal** in your inventory. The books are given once per player in a world. You can craft replacements. [Downloads](https://github.com/GWSheridan/Agri-Evolution/releases) · [Book recipes](Crafting-and-Cooking-Recipes)
+Use **Minecraft Java Edition 1.21.1** and **Java 21**. Download the JAR that matches your launcher profile and place it in that profile's `mods` folder. [Downloads](https://github.com/GWSheridan/Agri-Evolution/releases)
+
+| Loader | Minimum version | JAR from the release |
+| --- | --- | --- |
+| NeoForge | 21.1.267 | `agri_evolution-1.21.1-neoforge-1.5.1.jar` |
+| Forge | 52.1.21 | `agri_evolution-1.21.1-forge-1.5.1.jar` |
+| Fabric | Fabric Loader 0.20.1 | `agri_evolution-1.21.1-fabric-1.5.1.jar` |
+
+Fabric also needs **Fabric API 0.116.18+1.21.1** in the same folder. JEI is optional on every loader. [Fabric API](https://www.curseforge.com/minecraft/mc-mods/fabric-api)
+
+On a dedicated server, install the server version of your loader and put the Agri Evolution JAR in the server's `mods` folder. Add Fabric API there too if you use Fabric. Use the same loader and Agri Evolution version on the server and all clients. Back up an existing world before upgrading and keep it on its original loader.
+
+Join a world and look for **Grandmas Journal** and the **Building & Machines Journal** in your inventory. The books are given once per player in a world. You can craft replacements. [Book recipes](Crafting-and-Cooking-Recipes)
 
 Use **Grandmas Journal** for crop discoveries, traits, illustrated breeding recipes and your breeding plan. Use the **Building & Machines Journal** for tools, recipes and build diagrams.
 
@@ -29,3 +39,11 @@ Use **Grandmas Journal** for crop discoveries, traits, illustrated breeding reci
 - **Automation.** Start with a Seed Breeding Station for repeated crosses. Build a glass greenhouse to manage a whole bed, or work toward the compact Vertical Greenhouse.
 
 [Crop progression](Crop-Progression) · [Irrigation](Irrigation) · [Greenhouses](Greenhouses)
+
+## Plan a field
+
+Craft a **Farm Ledger** from a book, a compass and a copper ingot. Open its Fields tab and choose **Mark field**, then use the ledger on opposite farmland corners at the same height. A field can be up to 32×32 blocks. Each player can own 16 fields and save four layouts per field.
+
+Save planting layouts on the Layouts tab. The seed list includes loose seeds and Seed Bag contents. Turn on the field preview to see what still needs planting. Use the Status tab to check crop maturity, moisture, weeds and crop supports.
+
+Fields start private. Use the Sharing tab to invite players to view the field or edit its layouts. Only the owner can change sharing, rename the field or delete it.

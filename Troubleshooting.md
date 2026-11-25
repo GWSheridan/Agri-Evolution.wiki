@@ -2,6 +2,8 @@
 
 | What you see | What to check |
 | --- | --- |
+| The mod is missing on startup | Confirm the JAR matches the loader and is in the profile or server's `mods` folder. Check the Minecraft and Java versions. Fabric also requires Fabric API. [Installation](Getting-Started) |
+| A client can't join a server | Confirm the server and clients use the same loader and Agri Evolution version. Check both logs for missing dependencies or a mod version mismatch. |
 | Panel extends beyond the screen | Hold Ctrl and scroll or press the arrow keys to move around the journal or machine panel. Ctrl+Shift+scroll moves sideways. Lowering Minecraft's GUI Scale also gives more room. |
 | Refill held in reserve | The controller is protecting stored supply water. A sprinkler can still use its own tank during its watering time. Add water, lower the reserve or use Run for a temporary override. |
 | No Wild Wheat Seeds | Break short or tall Overworld grass. The drop is random, so try several patches. |
@@ -18,4 +20,4 @@
 | Vertical Greenhouse has no output | Check Grow or Breed is turned on, the tank has water, the correct trays are selected, and output storage has space. For native crops, check the harvest rule. |
 | Lunch Box won't feed | Close menus, make sure automatic feeding is on, check your hunger and leave at least one edible stack in an unprotected slot. |
 
-For a repeatable problem, include the mod version, Minecraft and NeoForge versions, steps to reproduce, and any relevant screenshot or log excerpt. For pipe problems, include the Spanner report and a picture of the source, fittings and head. [Report an issue](https://github.com/GWSheridan/Agri-Evolution/issues)
+For a repeatable problem, include the mod version, Minecraft version, loader and loader version, steps to reproduce, and any relevant screenshot or log excerpt. For pipe problems, include the Spanner report and a picture of the source, fittings and head. [Report an issue](https://github.com/GWSheridan/Agri-Evolution/issues)
