@@ -15,6 +15,7 @@ Agri Evolution 1.5.1 supports **Minecraft Java Edition 1.21.1** on **NeoForge, F
 | [Soil and crop care](Soil-and-Crop-Care) | Farmland tiers, nutrition, weeds, tools and crop supports |
 | [Irrigation](Irrigation) | Basins, sprinklers, reservoirs and scheduled irrigation zones |
 | [Greenhouses](Greenhouses) | Glass greenhouses, six-tray growing and breeding targets |
+| [Resource Workshop](Resource-Workshop) | Processing crops into irrigation, research and machine parts (1.6.0) |
 | [Food and garden orders](Food-and-Garden-Orders) | Batch cooking, preserves, the Lunch Box and shared deliveries |
 | [Crafting and cooking recipes](Crafting-and-Cooking-Recipes) | Ingredient lists and shaped crafting grids |
 | [Datapacks and compatibility](Datapacks-and-Compatibility) | Custom deliveries, external seeds and greenhouse harvest rules |

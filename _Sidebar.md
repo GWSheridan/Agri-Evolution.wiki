@@ -9,6 +9,7 @@
 - [Soil and crop care](Soil-and-Crop-Care)
 - [Irrigation](Irrigation)
 - [Greenhouses](Greenhouses)
+- [Resource Workshop](Resource-Workshop)
 - [Food and garden orders](Food-and-Garden-Orders)
 - [Crafting and cooking recipes](Crafting-and-Cooking-Recipes)
 - [Datapacks and compatibility](Datapacks-and-Compatibility)
