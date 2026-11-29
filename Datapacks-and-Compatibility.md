@@ -68,3 +68,9 @@ Save an order as `data/<namespace>/garden_orders/<name>.json`. After a reload, r
 ```
 
 Use a single-line title of up to 48 characters, one to four distinct ingredients and one reward. Each count must fit in one stack. The board shows up to 24 orders, sorted by namespace and filename. If an order or tray rule fails to load, check the server log for its path and the validation message. [Garden Order Board details](https://github.com/GWSheridan/Agri-Evolution/blob/main/docs/GARDEN_ORDERS.md)
+
+## KubeJS scripts
+
+Agri Evolution 1.6.2 adds optional KubeJS support for NeoForge on Minecraft 1.21.1. The examples show how to script a farming tool, irrigation basin upgrades, abilities and block interactions. Install KubeJS and Rhino alongside Agri Evolution, then put the item and hook registrations in startup scripts. [Setup and example scripts](https://github.com/GWSheridan/Agri-Evolution/blob/main/docs/KUBEJS.md)
+
+Forge and Fabric users on Minecraft 1.21.1 can use the Java Developer API through an add-on mod. [Developer API guide](https://github.com/GWSheridan/Agri-Evolution/blob/main/docs/DEVELOPER_API.md)
