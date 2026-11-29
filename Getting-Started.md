@@ -2,15 +2,17 @@
 
 ## Install the mod
 
-Use **Minecraft Java Edition 1.21.1** and **Java 21**. Download the JAR that matches your launcher profile and place it in that profile's `mods` folder. [Agri Evolution 1.6.1 downloads](https://github.com/GWSheridan/Agri-Evolution/releases/tag/v1.6.1)
+Use **Minecraft Java Edition 1.21.1** and **Java 21**. Download the JAR that matches your launcher profile and place it in that profile's `mods` folder. [Agri Evolution 1.6.2 downloads](https://github.com/GWSheridan/Agri-Evolution/releases/tag/v1.6.2)
 
 | Loader | Minimum version | JAR from the release |
 | --- | --- | --- |
-| NeoForge | 21.1.267 | `agri_evolution-1.21.1-neoforge-1.6.1.jar` |
-| Forge | 52.1.21 | `agri_evolution-1.21.1-forge-1.6.1.jar` |
-| Fabric | Fabric Loader 0.20.1 | `agri_evolution-1.21.1-fabric-1.6.1.jar` |
+| NeoForge | 21.1.267 | `agri_evolution-1.21.1-neoforge-1.6.2.jar` |
+| Forge | 52.1.21 | `agri_evolution-1.21.1-forge-1.6.2.jar` |
+| Fabric | Fabric Loader 0.20.1 | `agri_evolution-1.21.1-fabric-1.6.2.jar` |
 
 Fabric also needs **Fabric API 0.116.18+1.21.1** in the same folder. JEI is optional on every loader. [Fabric API](https://www.curseforge.com/minecraft/mc-mods/fabric-api)
+
+NeoForge modpacks can add KubeJS and Rhino to use the optional scripting hooks. [KubeJS setup and examples](Datapacks-and-Compatibility#kubejs-scripts)
 
 On a dedicated server, install the server version of your loader and put the Agri Evolution JAR in the server's `mods` folder. Add Fabric API there too if you use Fabric. Use the same loader and Agri Evolution version on the server and all clients. Back up an existing world before upgrading and keep it on its original loader.
 

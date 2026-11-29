@@ -2,7 +2,7 @@
 
 Agri Evolution adds crop breeding, soil research, irrigation and greenhouse automation to Minecraft. Start by saving seeds from a small garden, then work your way toward better crop lines, resource harvests and automated growing.
 
-Agri Evolution 1.6.1 supports **Minecraft Java Edition 1.21.1** on **NeoForge, Forge and Fabric**. The same crops, breeding recipes and machines are available on each loader. The getting-started guide lists the loader versions and download names. [Getting started](Getting-Started) · [Downloads](https://github.com/GWSheridan/Agri-Evolution/releases) · [Changelog](https://github.com/GWSheridan/Agri-Evolution/blob/main/CHANGELOG.md)
+Agri Evolution 1.6.2 supports **Minecraft Java Edition 1.21.1** on **NeoForge, Forge and Fabric**. The same crops, breeding recipes and machines are available on each loader. The getting-started guide lists the loader versions and download names. [Getting started](Getting-Started) · [Downloads](https://github.com/GWSheridan/Agri-Evolution/releases) · [Changelog](https://github.com/GWSheridan/Agri-Evolution/blob/main/CHANGELOG.md)
 
 | Page | What you'll find |
 | --- | --- |
@@ -18,7 +18,7 @@ Agri Evolution 1.6.1 supports **Minecraft Java Edition 1.21.1** on **NeoForge, F
 | [Resource Workshop](Resource-Workshop) | Processing crops into irrigation, research and machine parts (1.6.0) |
 | [Food and garden orders](Food-and-Garden-Orders) | Batch cooking, preserves, the Lunch Box and shared deliveries |
 | [Crafting and cooking recipes](Crafting-and-Cooking-Recipes) | Ingredient lists and shaped crafting grids |
-| [Datapacks and compatibility](Datapacks-and-Compatibility) | Custom deliveries, external seeds and greenhouse harvest rules |
+| [Datapacks and compatibility](Datapacks-and-Compatibility) | Custom deliveries, external seeds, greenhouse harvest rules and optional NeoForge KubeJS support |
 | [Developer API](https://github.com/GWSheridan/Agri-Evolution/blob/main/docs/DEVELOPER_API.md) | Java add-on hooks for tools, basin upgrades, abilities and surface actions (1.6.1) |
 | [Troubleshooting](Troubleshooting) | Checks for common problems and what to include in a bug report |
 
