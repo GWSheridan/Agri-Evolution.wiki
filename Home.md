@@ -19,6 +19,7 @@ Agri Evolution 1.6.0 supports **Minecraft Java Edition 1.21.1** on **NeoForge, F
 | [Food and garden orders](Food-and-Garden-Orders) | Batch cooking, preserves, the Lunch Box and shared deliveries |
 | [Crafting and cooking recipes](Crafting-and-Cooking-Recipes) | Ingredient lists and shaped crafting grids |
 | [Datapacks and compatibility](Datapacks-and-Compatibility) | Custom deliveries, external seeds and greenhouse harvest rules |
+| [Developer API](https://github.com/GWSheridan/Agri-Evolution/blob/main/docs/DEVELOPER_API.md) | Java add-on hooks for tools, basin upgrades, abilities and surface actions (1.6.1) |
 | [Troubleshooting](Troubleshooting) | Checks for common problems and what to include in a bug report |
 
 Agri Evolution is created and developed by **GWSHERIDAN** and distributed under the [MIT license](https://github.com/GWSheridan/Agri-Evolution/blob/main/LICENSE).

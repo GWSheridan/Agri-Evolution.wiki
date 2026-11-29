@@ -13,6 +13,7 @@
 - [Food and garden orders](Food-and-Garden-Orders)
 - [Crafting and cooking recipes](Crafting-and-Cooking-Recipes)
 - [Datapacks and compatibility](Datapacks-and-Compatibility)
+- [Developer API](https://github.com/GWSheridan/Agri-Evolution/blob/main/docs/DEVELOPER_API.md)
 - [Troubleshooting](Troubleshooting)
 
 [Downloads](https://github.com/GWSheridan/Agri-Evolution/releases) · [Issues](https://github.com/GWSheridan/Agri-Evolution/issues)
