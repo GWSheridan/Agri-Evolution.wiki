@@ -100,3 +100,20 @@ The 84 crafting recipes supplied by Agri Evolution. Each shaped row is written l
 | Strawberry Tart | Wheat, Egg, Sugar, Strawberry or Berry Jam | Any order |
 | Summer Fruit Compote | Bowl, Rhubarb, Grape, Cantaloupe, Sugar | Any order |
 | Tomato & Basil Soup | Bowl, Tomato, Basil, Onion | Any order |
+
+### Meals added in 1.7.0
+
+Use these recipes in any order at a crafting table or queue them at a Batch Cooking Station.
+
+| Meal | Ingredients |
+| --- | --- |
+| Rosemary Chicken Tray | Raw or Cooked Chicken, Potato or Baked Potato, Broccoli, Rosemary |
+| Pepper Beef Rice | Bowl, Raw Beef or Steak, Rice, Pepper, Garlic |
+| Mint & Pea Soup | Bowl, Peas, Mint, Onion |
+| Cranberry Pork Roast | Raw or Cooked Porkchop, Cranberry, Sweet Potato, Thyme |
+| Supper Stew | Beetroot Soup, Mushroom Stew, Rabbit Stew or Suspicious Stew, plus Cabbage, Sweet Potato and Thyme |
+| Forager's Pot | Bowl, Carrot, Ginger, Beans, and one of Pufferfish, Rotten Flesh, Spider Eye, Poisonous Potato, Chorus Fruit or Ominous Bottle |
+| Golden Fruit Compote | Bowl, Cranberry, Honey Bottle, and one of Golden Carrot, Golden Apple or Enchanted Golden Apple |
+| Harvest Trifle | Cookie, Pumpkin Pie or Cake, plus one of Blackberry, Sweet Berries or Glow Berries, a Milk Bucket and Raspberry |
+
+In 1.7.0, Herb Lamb Platter, Rabbit Garden Stew and Salmon Rice Bowl accept their respective raw meats or fish. Garlic Cod Dinner accepts raw cod and tropical fish. Use beetroot in place of turnip for Root Vegetable Stew, dried kelp in place of kale for Braised Garden Greens, and a melon slice in place of cantaloupe for Melon & Berry Sundae.

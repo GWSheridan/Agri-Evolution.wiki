@@ -10,6 +10,7 @@
 - [Irrigation](Irrigation)
 - [Greenhouses](Greenhouses)
 - [Resource Workshop](Resource-Workshop)
+- [Farm Production](Farm-Production)
 - [Food and garden orders](Food-and-Garden-Orders)
 - [Crafting and cooking recipes](Crafting-and-Cooking-Recipes)
 - [Datapacks and compatibility](Datapacks-and-Compatibility)

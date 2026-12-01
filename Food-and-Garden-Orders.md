@@ -6,9 +6,11 @@ Use a crafting table for sandwiches, soups, stews, mains and desserts. Ingredien
 
 ## Batch Cooking Station
 
-Choose one of the 44 existing meals with the recipe arrows and queue batches of **1**, **4** or **16**. Load the ingredients into the station and collect finished meals from their own row. Ingredient alternatives from the crafting table work here too. Empty containers left by crafting, such as a bottle from Berry Jam, go into **Containers**. Bowls that are part of the completed meal come back when you eat it.
+Choose a meal with the recipe arrows and queue batches of **1**, **4** or **16**. Load the ingredients into the station and collect finished meals from their own row. Ingredient alternatives from the crafting table work here too. Empty containers left by crafting, such as a bottle from Berry Jam, go into **Containers**. Bowls that are part of the completed meal come back when you eat it.
 
 The queue holds eight jobs. Click the cross beside a job to cancel it. The station waits when it needs ingredients or room in an output slot, and keeps its inventory and queue when the world is saved. [Cooking station recipe](Crafting-and-Cooking-Recipes)
+
+In 1.7.0 you can use every vanilla food in a meal, including raw meats, leftover stews, cake and golden foods. Each dish has its own hunger and saturation values. Eat a special ingredient on its own when you want its vanilla effect. Use the Farm Ledger to see what the kitchen is missing for its next serving. [New recipes](Crafting-and-Cooking-Recipes#meals-added-in-170) · [Farm Production](Farm-Production)
 
 ## Preserving Station
 
