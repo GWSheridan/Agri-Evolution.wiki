@@ -2,7 +2,7 @@
 
 Agri Evolution adds crop breeding, soil research, irrigation and greenhouse automation to Minecraft. Start by saving seeds from a small garden, then work your way toward better crop lines, resource harvests and automated growing.
 
-Agri Evolution 1.6.2 supports **Minecraft Java Edition 1.21.1** on **NeoForge, Forge and Fabric**. The same crops, breeding recipes and machines are available on each loader. The getting-started guide lists the loader versions and download names. [Getting started](Getting-Started) · [Downloads](https://github.com/GWSheridan/Agri-Evolution/releases) · [Changelog](https://github.com/GWSheridan/Agri-Evolution/blob/main/CHANGELOG.md)
+Agri Evolution 1.7.0 supports **Minecraft Java Edition 1.21.1** on **NeoForge, Forge and Fabric**. The same crops, breeding recipes and machines are available on each loader. The getting-started guide lists the loader versions and download names. [Getting started](Getting-Started) · [Downloads](https://github.com/GWSheridan/Agri-Evolution/releases) · [Changelog](https://github.com/GWSheridan/Agri-Evolution/blob/main/CHANGELOG.md)
 
 | Page | What you'll find |
 | --- | --- |
