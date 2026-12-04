@@ -22,4 +22,6 @@ Select an item in **Targets**, then open **Ingredient requests**.
 
 Copper Couplings can go straight into irrigation recipes once collected. The same approach works for greenhouse harvests going into a kitchen and Workshop parts going into machine upgrades.
 
+In 1.8.0, a linked Produce Depot can supply the next job directly from this screen. Open **Production → Projects** to work on shared field goals. [Connected Farms](Connected-Farms)
+
 [Resource Workshop](Resource-Workshop) · [Batch Cooking](Food-and-Garden-Orders#batch-cooking-station) · [New meals and ingredient alternatives](Crafting-and-Cooking-Recipes#meals-added-in-170)

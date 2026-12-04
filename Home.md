@@ -17,6 +17,7 @@ Agri Evolution 1.7.0 supports **Minecraft Java Edition 1.21.1** on **NeoForge, F
 | [Greenhouses](Greenhouses) | Glass greenhouses, six-tray growing and breeding targets |
 | [Resource Workshop](Resource-Workshop) | Processing crops into irrigation, research and machine parts (1.6.0) |
 | [Farm Production](Farm-Production) | Track farm stock and see what linked workstations need (1.7.0) |
+| [Connected Farms](Connected-Farms) | Produce Depots, workstation supplies and shared projects (1.8.0) |
 | [Food and garden orders](Food-and-Garden-Orders) | Batch cooking, preserves, the Lunch Box and shared deliveries |
 | [Crafting and cooking recipes](Crafting-and-Cooking-Recipes) | Ingredient lists and shaped crafting grids |
 | [Datapacks and compatibility](Datapacks-and-Compatibility) | Custom deliveries, external seeds, greenhouse harvest rules and optional NeoForge KubeJS support |
