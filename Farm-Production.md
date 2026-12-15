@@ -24,4 +24,6 @@ Copper Couplings can go straight into irrigation recipes once collected. The sam
 
 In 1.8.0, a linked Produce Depot can supply the next job directly from this screen. Open **Production → Projects** to work on shared field goals. [Connected Farms](Connected-Farms)
 
+In 1.9.0, field owners can turn on automatic supply per Workshop or kitchen and reserve stock in each linked depot. The ingredient request shows which ingredient or machine slot is holding up a job. [Automatic supply and reserves](Connected-Farms#automate-supply-190)
+
 [Resource Workshop](Resource-Workshop) · [Batch Cooking](Food-and-Garden-Orders#batch-cooking-station) · [New meals and ingredient alternatives](Crafting-and-Cooking-Recipes#meals-added-in-170)

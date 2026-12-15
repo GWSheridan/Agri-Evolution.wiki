@@ -14,7 +14,19 @@ The depot holds 54 stacks. Open it like a chest or use hoppers to load and unloa
 2. Select a saved output target for the Workshop, or queue a meal in Batch Cooking.
 3. Open **Production → Ingredient requests**, choose the station and click **Supply next job**.
 
-The Ledger fills the missing input slots for one job at a time. It checks the linked depots in link order and waits for you to press the button again before supplying another job. A shortage, blocked slot or changed recipe leaves the stock where it was. Stay within 64 blocks of the field and the machines, in the same dimension. The field owner and invited editors can supply jobs.
+The Ledger fills the missing input slots for one job at a time, checking depots in link order. A shortage, blocked slot or changed recipe leaves the stock where it was. Stay within 64 blocks of the field and the machines, in the same dimension. The field owner and invited editors can supply jobs.
+
+## Automate supply (1.9.0)
+
+Only the field owner can turn on **Auto** in **Production → Ingredient requests**. Choose the machine and, for a Workshop, select a saved output target first. The Workshop keeps supplying jobs for that product. To change it, switch Auto off, select the new target and switch Auto on. A kitchen always uses the first queued meal. Saved target amounts are stock goals. Use **Auto: on** to pause a machine once you have enough.
+
+The machine checks for one job about once a second while the owner is online and within 64 blocks of the field, machine and depots. You can close or put away the Ledger after switching Auto on. The request shows why a job is waiting, such as a missing ingredient, reserved stock or full output. Only loaded machines and depots are used.
+
+## Keep stock in a depot (1.9.0)
+
+In **Production → Reserves**, choose a linked depot. Enter an item ID or hold the item in your offhand and click **Offhand**, then set the minimum stock and click **Save**. Each depot can keep reserves for up to eight item types. Enter **0** to clear one. Reserves are counted across all stacks of the item in that depot, including named stacks.
+
+Manual and automatic Ledger transfers both respect depot reserves, even when two fields share the same depot. Taking stock by hand or using hoppers works as usual.
 
 ## Complete shared projects
 
