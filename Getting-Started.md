@@ -2,13 +2,13 @@
 
 ## Install the mod
 
-Use **Minecraft Java Edition 1.21.1** and **Java 21**. Download the JAR that matches your launcher profile and place it in that profile's `mods` folder. [Agri Evolution 1.7.0 downloads](https://github.com/GWSheridan/Agri-Evolution/releases/tag/v1.7.0)
+Use **Minecraft Java Edition 1.21.1** and **Java 21**. Download the JAR that matches your launcher profile and place it in that profile's `mods` folder. [Agri Evolution 1.9.0 downloads](https://github.com/GWSheridan/Agri-Evolution/releases/tag/v1.9.0)
 
 | Loader | Minimum version | JAR from the release |
 | --- | --- | --- |
-| NeoForge | 21.1.267 | `agri_evolution-1.21.1-neoforge-1.7.0.jar` |
-| Forge | 52.1.21 | `agri_evolution-1.21.1-forge-1.7.0.jar` |
-| Fabric | Fabric Loader 0.20.1 | `agri_evolution-1.21.1-fabric-1.7.0.jar` |
+| NeoForge | 21.1.267 | `agri_evolution-1.21.1-neoforge-1.9.0.jar` |
+| Forge | 52.1.21 | `agri_evolution-1.21.1-forge-1.9.0.jar` |
+| Fabric | Fabric Loader 0.20.1 | `agri_evolution-1.21.1-fabric-1.9.0.jar` |
 
 Fabric also needs **Fabric API 0.116.18+1.21.1** in the same folder. JEI is optional on every loader. [Fabric API](https://www.curseforge.com/minecraft/mc-mods/fabric-api)
 
