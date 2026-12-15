@@ -26,4 +26,6 @@ In 1.8.0, a linked Produce Depot can supply the next job directly from this scre
 
 In 1.9.0, field owners can turn on automatic supply per Workshop or kitchen and reserve stock in each linked depot. The ingredient request shows which ingredient or machine slot is holding up a job. [Automatic supply and reserves](Connected-Farms#automate-supply-190)
 
+In 1.10.0, open a machine's **Setup** to stop at a saved target or route finished goods to a depot. [Stock limits and delivery](Connected-Farms#set-stock-limits-and-deliver-finished-goods-1100)
+
 [Resource Workshop](Resource-Workshop) · [Batch Cooking](Food-and-Garden-Orders#batch-cooking-station) · [New meals and ingredient alternatives](Crafting-and-Cooking-Recipes#meals-added-in-170)

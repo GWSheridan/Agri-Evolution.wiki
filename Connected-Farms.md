@@ -28,6 +28,14 @@ In **Production → Reserves**, choose a linked depot. Enter an item ID or hold 
 
 Manual and automatic Ledger transfers both respect depot reserves, even when two fields share the same depot. Taking stock by hand or using hoppers works as usual.
 
+## Set stock limits and deliver finished goods (1.10.0)
+
+Save a target in **Production → Targets**, then open the linked machine in **Ingredient requests**. Turn on automatic supply, click **Setup**, choose **Stop at stock target** and save. If your target is 32 Copper Couplings, the Workshop tops up the field when its stock falls below 32. The last batch can take stock over the target. A kitchen uses the target for the first queued meal and keeps the rest of the queue until it can cook again.
+
+The Ledger counts completed goods in linked machines and depots. Machine inputs and cooking container returns stay out of the count. Machines with a stock limit wait while the field owner is away or any linked stock inventory is unavailable. When the owner returns and the whole field can be counted, production resumes if there is a shortage.
+
+Use the output button in **Setup** to choose a linked Produce Depot, then save. Finished goods go there when space is available. The machine keeps any remainder in its normal output slots. You can return to **Output stays in machine** whenever you want to collect from the machine or use hoppers.
+
 ## Complete shared projects
 
 Open **Production → Projects** and bring the requested goods in your main inventory. Owners and invited editors can contribute to the same field. Each click contributes up to the remaining amounts. The page keeps the field's progress between visits.
